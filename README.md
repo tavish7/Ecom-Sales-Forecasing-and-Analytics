@@ -113,7 +113,7 @@ Interactive report: **`PowerBI/ecom_report.pbix`**
 KPI cards, monthly revenue trend, top 5 categories, payment mix, and daily detail table.
 
 <p align="center">
-  <img src="PowerBI/Dashboard/Executive%20Summary.png" alt="EcomeX Executive Overview — revenue KPIs, monthly trend, top categories, payment mix" width="900"/>
+  <img src="Dashboard/Executive%20Summary.png" alt="EcomeX Executive Overview — revenue KPIs, monthly trend, top categories, payment mix" width="900"/>
 </p>
 
 ### Sales Trend & Forecasting
@@ -121,7 +121,7 @@ KPI cards, monthly revenue trend, top 5 categories, payment mix, and daily detai
 Actual vs **SARIMA / Prophet / LSTM**, model accuracy table, revenue by weekday, units by year/quarter.
 
 <p align="center">
-  <img src="PowerBI/Dashboard/Sales%20Trend.png" alt="EcomeX Sales Trend — forecast vs actual and model metrics" width="900"/>
+  <img src="Dashboard/Sales%20Trend.png" alt="EcomeX Sales Trend — forecast vs actual and model metrics" width="900"/>
 </p>
 
 ### Star schema (Power BI)
@@ -129,7 +129,7 @@ Actual vs **SARIMA / Prophet / LSTM**, model accuracy table, revenue by weekday,
 `fact_sales` at center; dimensions and `forecast_comparison` joined to `dim_date` for synchronized time filtering.
 
 <p align="center">
-  <img src="PowerBI/Data%20Modelling.png" alt="Power BI star schema — fact_sales and dimensions" width="700"/>
+  <img src="Data Modelling.png" alt="Power BI star schema — fact_sales and dimensions" width="700"/>
 </p>
 
 **Report pages:** Executive Overview · Sales Trend · Product Insights · Regional Analysis
